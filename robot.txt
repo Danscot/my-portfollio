@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://danscot.tech/sitemap.xml
