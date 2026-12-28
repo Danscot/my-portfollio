@@ -13,25 +13,26 @@
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
     <!-- Icônes du site (Générées via Favicon.io) -->
-    <link rel="icon" type="image/x-icon" href="https://www.danscot.dev/favicon.ico" />
-    <link rel="icon" type="image/png" sizes="32x32" href="https://www.danscot.dev/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="https://www.danscot.dev/favicon-16x16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="https://www.danscot.dev/apple-touch-icon.png" />
+    <link rel="icon" type="image/x-icon" href="https://danscot.tech/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://danscot.tech/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="https://danscot.tech/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://danscot.tech/apple-touch-icon.png" />
 
     <!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.danscot.dev/" />
+    <meta property="og:url" content="https://danscot.tech/" />
+    <link rel="canonical" href="https://danscot.tech/" />
     <meta property="og:site_name" content="Daniel Scotfield Portfolio" />
     <meta property="og:title" content="Daniel Scotfield | Full-Stack & Mobile Developer" />
     <meta property="og:description" content="Découvrez le portfolio de Daniel Scotfield. Explorez mes applications mobiles, mes architectures de projets SaaS et mes intégrations IA." />
-    <meta property="og:image" content="https://www.danscot.dev/preview.jpg" />
+    <meta property="og:image" content="https://danscot.tech/preview.jpg" />
 
     <!-- Twitter / TikTok / Slack -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://www.danscot.dev/" />
+    <meta name="twitter:url" content="https://danscot.tech/" />
     <meta name="twitter:title" content="Daniel Scotfield | Full-Stack & Mobile Developer" />
     <meta name="twitter:description" content="Découvrez le portfolio de Daniel Scotfield. Explorez mes applications mobiles, mes architectures de projets SaaS et mes intégrations IA." />
-    <meta name="twitter:image" content="https://www.danscot.dev/preview.jpg" />
+    <meta name="twitter:image" content="https://danscot.tech/preview.jpg" />
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -484,6 +485,9 @@
           <p>
             Today I build web platforms, deploy them on cloud infrastructure, write automation scripts and bots, and integrate LLM-based reasoning into real applications. Sometimes for clients, sometimes for fun, always with the goal of making things that actually work.
           </p>
+          <p>
+            This portfolio is Daniel Scotfield / Danscot's current site, hosted at <a href="https://danscot.tech" target="_blank" rel="noopener">https://danscot.tech</a>. It was formerly associated with <code>danscot.dev</code>, which expired and is no longer under my control.
+          </p>
         </div>
         <div class="timeline fade-up">
           <div class="tl-item">
@@ -528,7 +532,7 @@
             </div>
           </div>
           <div class="proj-right">
-            <a href="https://digistore.danscot.dev/" target="_blank" rel="noopener" class="proj-link">
+            <a href="https://digistore.danscot.tech/" target="_blank" rel="noopener" class="proj-link">
               Site
               <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
             </a>
@@ -554,7 +558,7 @@
             </div>
           </div>
           <div class="proj-right">
-            <a href="https://bothost.danscot.dev/" target="_blank" rel="noopener" class="proj-link">
+            <a href="https://bothost.danscot.tech/" target="_blank" rel="noopener" class="proj-link">
               Site
               <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
             </a>
@@ -579,7 +583,7 @@
             </div>
           </div>
           <div class="proj-right">
-            <a href="https://api.danscot.dev/" target="_blank" rel="noopener" class="proj-link">
+            <a href="https://api.danscot.tech/" target="_blank" rel="noopener" class="proj-link">
               Site
               <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
             </a>
@@ -809,8 +813,10 @@ document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniel Scotfield",
-  "alternateName": "Danscot",
-  "url": "https://www.danscot.dev",
+  "alternateName": [
+    "Danscot"
+  ],
+  "url": "https://danscot.tech",
   "jobTitle": "Full-Stack & Mobile Developer",
   "knowsAbout": [
     "Computer Science",
@@ -823,6 +829,18 @@ document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
     "https://github.com/Danscot/",
     "https://www.linkedin.com/in/danscot/"
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Daniel Scotfield Portfolio",
+  "url": "https://danscot.tech/",
+  "publisher": {
+    "@type": "Person",
+    "name": "Daniel Scotfield"
+  }
 }
 </script>
 </body>
